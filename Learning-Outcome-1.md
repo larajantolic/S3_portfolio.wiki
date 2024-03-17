@@ -1,0 +1,31 @@
+## Train app
+
+
+For one of the workshops, I had to come up with solutions and create different prototypes for the train app. I created designs based on the needs of three personas. I opted for a minimalistic design with large icons to avoid overwhelming users, catering specifically to one of their needs for something simple, easy to navigate, and minimalistic. This also made the app more readable for senior citizens. I included features like adding frequently used locations to the main page for easy access and a section for already purchased tickets to resolve the issue of searching through the app to find a ticket when needed. I started with a paper prototype, and received feedback that it had too many details, such as the visualization of the map, so in the second version, I removed a lot of unnecessary details to make it cleaner and less overwhelming. In the high-fidelity prototype that I created using Figma, I decided to use blue as my color palette because it's a calming color. This choice is significant since the app is often used last minute in a stressed environment. I also decided to include a feature for scrolling left or right for the locations option, as it allowed me to use fewer icons, making the front page look even more minimalistic while also adding a commonly used feature. Feedback for my prototypes was not yet given by teachers as they were not present this past Wednesday.
+
+Link for mid-fidelity and high-fidelity prototyp: https://www.figma.com/file/ajs1PIXHlQdfPZDHwMwpeh/Untitled?type=design&node-id=0%3A1&mode=design&t=T92ZYNc7bFNWcY1I-1
+
+### Needs
+
+
+
+![WhatsApp Image 2024-03-17 at 23 13 31 (1)](https://github.com/larajantolic/S3_portfolio/assets/156242796/bdc92e93-4034-4b8a-9325-53b01b28e51a)
+
+
+### Paper prototyp 1
+
+![WhatsApp Image 2024-03-17 at 23 13 31 (3)](https://github.com/larajantolic/S3_portfolio/assets/156242796/dd9c7aa5-58a9-4da9-8d84-53bb0fcd3730)
+
+![WhatsApp Image 2024-03-17 at 23 13 31 (2)](https://github.com/larajantolic/S3_portfolio/assets/156242796/c6016823-1080-4fcc-80b0-e48afcd12464)
+
+
+### Paper prototyp 2
+
+
+![WhatsApp Image 2024-03-17 at 23 13 31 (4)](https://github.com/larajantolic/S3_portfolio/assets/156242796/ff0e9ff8-be8f-4351-9d25-04c8c9ab00af)
+
+
+
+
+
+
