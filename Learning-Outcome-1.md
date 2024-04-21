@@ -63,7 +63,7 @@ For a Blender workshop assignment, I had to create a low-poly diorama. I started
 
 # Train App High-Fidelity Prototype
 
-I created a final high-fidelity prototype for a train app. Based on users needs, I designed the app with a minimalist style. The main page has simple navigation and large icons, making it user-friendly for elderly people and those in a hurry. It also includes a section for already-owned tickets for easy access. There's a live update feature where you can enter your destination and get real-time information on all trains running that route. The app has a ticket shop and a subscription section, allowing seniors to buy senior tickets and students to buy student tickets, both of which show up in their subscription section. I also added a day ticket option for everyone else.
+I created a final high-fidelity prototype for a train app. Based on users needs, I designed the app with a minimalist style. The main page has simple navigation and large icons, making it user-friendly for elderly people and those in a hurry. It also includes a section for already-owned tickets for easy access. There's a live update feature where you can enter your destination and get real-time information on all trains running that route. The app has a ticket shop and a subscription section, allowing seniors to buy senior tickets and students to buy student tickets, both of which show up in their subscription section. I also added a day ticket option for everyone else. Link: https://www.figma.com/file/ajs1PIXHlQdfPZDHwMwpeh/Untitled?type=design&node-id=0%3A1&mode=design&t=tnFbAjoOw3O9ULK6-1
 
 
 ### Final Train App
