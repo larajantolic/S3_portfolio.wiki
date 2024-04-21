@@ -57,4 +57,19 @@ This was my first time doing secondary research. I started by listing the topics
 ### APA
 ![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/438ee5b3-a8cc-42c9-88af-0482811f5f29)
 
+# Lotus Blossom
+
+We used the Lotus Blossom method to come up with ideas for our concept. This gave us an overview of potential ideas that we could use for our final product. The three of us wrote down our problem and then brainstormed some parts together, but mostly each of us worked on a section individually. If someone had an idea, they would add it to the others.
+
+![WhatsApp Image 2024-04-11 at 16 28 15](https://github.com/larajantolic/S3_portfolio/assets/156242796/ca0c4c44-cfff-4a83-b2c6-b99136e49467)
+
+
+# User Scenario
+
+Based on personas and the empathy map, I created a user scenario to better visualize our concept. Persona Liam has a goal to research a specific historical event after hearing about it. He searches the internet for more information but only finds websites with really long articles. He feels frustrated because it's taking too long, so he keeps looking and finds a website with an interactive map where he can get all the info in just a few minutes. This makes him feel satisfied.
+
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/1022ed1b-1492-47c0-9c4c-dbb71bb79df9)
+
+
+
 
