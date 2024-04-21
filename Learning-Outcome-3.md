@@ -89,6 +89,25 @@ As part of the research, I conducted an interview. Another group member came up 
 [InterviewHEX.docx](https://github.com/larajantolic/S3_portfolio/files/15053109/InterviewHEX.docx)
 
 
+# Business Card Iterations
+
+After looking for some inspiration, I started working on my business card. I knew I wanted color and a minimalist design. I started experimenting and came up with my first version. I made the card square-shaped and added the letter "L" to the front. 
+
+### First version
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/5dff23dc-6b22-46ab-ac5f-4006582fab94)
+
+Once I was happy with the design, I tried different colors, but none looked quite right, so I asked a fellow student for feedback. They suggested combining colors. 
+
+### Combined Version
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/4eeeb47d-d16d-4421-9360-a6bf982b7ead)
+
+I tried it, but it felt too busy, so I decided to simplify it a lot. That's how I came up with my final version.
+
+### Final Version
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/e26327fe-c249-4ca1-a2a5-0d3d161b8eef)
+
+
+
 
 
 
