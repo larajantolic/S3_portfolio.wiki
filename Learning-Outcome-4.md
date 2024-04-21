@@ -6,3 +6,37 @@ As part of a workshop, we had to create a poster to represent the blue-sky think
 
 ![WhatsApp Image 2024-03-17 at 23 11 52](https://github.com/larajantolic/S3_portfolio/assets/156242796/e89ea5ca-c64e-4060-8ee4-e1ba7e03fa57)
 
+# Group Contract for Group Project
+
+Another team member and I created a contract for our team. I handled the sections on Goals, Participation, and Meetings, and then we worked together on the rules.
+
+The contract assigns each team member a primary role. Everyone gives their opinion, but that person is sort of the lead for their role's tasks. This ties into the Participation section of the contract. By setting a specific meeting time each week, we ensure everyone shows up and we get the work done. Clear goals keep everyone on the same page, and having rules and consequences for certain actions maintains professionalism and reduces misunderstandings.
+
+### PDF of Contract
+[Team Contract (1).pdf](https://github.com/larajantolic/S3_portfolio/files/15053046/Team.Contract.1.pdf)
+
+# Motivation Letter
+
+We had to write a motivation letter to get the project we wanted. The first version was written by another team member, but it seemed a little cold and short. Because of this, a few things were added. After that version, I added a few more sentences to show how we relate to the project and why the topic is important to us. I also highlighted the true goal of our team.
+
+### Final version of motivation letter
+The values of stories and the message of freedom that Stichting 18 September organisation represents is something we as group share.
+Right now, the message of freedom is more important than ever, taking into account the current world disputes like Ukraine, Gaza, and in Haiti.
+
+
+Our team consists of people from different countries and backgrounds. We've heard many stories from our relatives related to this topic and understand the importance of sharing not just the stories themselves but also the messages they convey.
+
+We are very interested in history and what's happening in the world now.
+
+We are convinced that keeping memories and stories alive play a crucial part in preventing mistakes and choices made in the past.
+
+We believe that with our background and our skills, we are more than fit to take on this challenge. 
+And we are very eager to learn about the stories that unfolded in Eindhoven not too long ago and to raise awareness about them in the years to come!
+
+Freedom is everyone's right.
+
+
+Team HEX
+
+
+
