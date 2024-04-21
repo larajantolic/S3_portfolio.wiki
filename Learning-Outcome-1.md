@@ -44,4 +44,15 @@ Once our group got the project, we started brainstorming. Our main idea was an i
 
 
 
+# Blender: Low-poly diorama
+
+For a Blender workshop assignment, I had to create a low-poly diorama. I started with some research and made a mood board to decide the direction I wanted to take. I settled on an old Arabic house. I sketched it out and then created it in Blender. While working on it, I learned a lot of new things in Blender and also followed a YouTube video to create a palm tree.
+
+### Arabic House
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/2f590907-c905-412d-971d-8281d2d5f9ee)
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/9062aaf9-5ec8-46d9-9e4c-59a8a96d3936)
+
+
+
+
 
