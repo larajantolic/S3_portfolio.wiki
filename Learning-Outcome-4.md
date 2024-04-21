@@ -47,3 +47,14 @@ As part of the research, I conducted an interview. Another group member came up 
 [InterviewHEX.docx](https://github.com/larajantolic/S3_portfolio/files/15053109/InterviewHEX.docx)
 
 
+# Secondary Research for Group Project
+
+This was my first time doing secondary research. I started by listing the topics I needed more information about that were relevant to the project. I looked into everything from conveying history effectively to technology and interactive maps in education, and how to design them. Most of my research came from online articles, including those from professionals and existing research studies. I noted the most relevant information and asked for feedback, which suggested providing more details for better understanding. I updated my work based on this feedback and submitted it. This process helped clarify how to present the map and communicate with the target group. I then received feedback to use APA for citations, which I applied to my sources.
+
+### Concept Document
+[Hex Concept Document V2.pdf](https://github.com/larajantolic/S3_portfolio/files/15053142/Hex.Concept.Document.V2.pdf)
+
+### APA
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/438ee5b3-a8cc-42c9-88af-0482811f5f29)
+
+
