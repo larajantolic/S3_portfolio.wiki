@@ -68,6 +68,14 @@ I started by creating a mood board to find what would suit me best. Then, based 
 
 
 ### Final Blender version
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/6a275768-cfd9-49b4-b435-076d445303fa)
+
+
+# Group Project Evolution
+The first idea for the group project was to make an interactive map of Eindhoven that would include videos from that event or time period, interviews with people involved, and short explanations of the historical event. While this met the goal of educating people about the event, I felt it didn't connect with today's world or show how choices and freedom can impact the future. So, I suggested making it black and white for the historical content, and then providing a more detailed map showing what those places look like today.
+
+### Mind Map
+
 
 
 
