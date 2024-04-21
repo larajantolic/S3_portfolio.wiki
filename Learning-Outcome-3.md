@@ -54,6 +54,9 @@ This was my first time doing secondary research. I started by listing the topics
 ### APA
 ![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/438ee5b3-a8cc-42c9-88af-0482811f5f29)
 
+### Concept Document
+[Hex Concept Document V2.pdf](https://github.com/larajantolic/S3_portfolio/files/15053133/Hex.Concept.Document.V2.pdf)
+
 
 # Iteration in Blender Project
 
