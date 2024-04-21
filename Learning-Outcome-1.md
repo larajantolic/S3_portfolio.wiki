@@ -70,6 +70,11 @@ I created a final high-fidelity prototype for a train app. Based on users needs,
 ![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/084a36c7-d6ed-44d3-9854-22cad1a29a35)
 
 
+# PWA Assignment
+As part of a workshop I attended, I worked on a PWA (Progressive Web App). We were able to install it, and it also sends push notifications.
+Link: https://i519456.hera.fontysict.net/pwa-workshop/ 
+
+
 
 
 
