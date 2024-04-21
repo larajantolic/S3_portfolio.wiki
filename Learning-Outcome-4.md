@@ -39,4 +39,11 @@ Freedom is everyone's right.
 Team HEX
 
 
+# Interview for Group Project
+
+As part of the research, I conducted an interview. Another group member came up with the questions, which I then used to interview someone. That interview gave us more information about what users prefer and what they actually want. It also helped us understand which parts to focus on and pay more attention to when creating the product, and whether the map would be something they’d want to use for educational purposes.
+
+### Interview transcript
+[InterviewHEX.docx](https://github.com/larajantolic/S3_portfolio/files/15053109/InterviewHEX.docx)
+
 
