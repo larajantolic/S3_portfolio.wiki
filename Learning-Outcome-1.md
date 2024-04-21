@@ -25,6 +25,14 @@ Link for mid-fidelity and high-fidelity prototyp: https://www.figma.com/file/ajs
 
 
 
+# I Can Count: JS
+
+As an assignment, I created a website where, using HTML, CSS, and JavaScript, I made a number count-up feature. The numbers count up while the background color changes. I decided to use the same base color but change it to different shades as the numbers go up. The base color gets lighter and lighter as the number gets higher.
+
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/29ffece2-e476-4b6b-b848-6f77d510856f)
+
+
+
 
 # Business Card Design
 
