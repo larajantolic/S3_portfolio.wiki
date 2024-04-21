@@ -11,6 +11,14 @@ Link for mid-fidelity and high-fidelity: https://www.figma.com/file/ajs1PIXHlQdf
 
 ![WhatsApp Image 2024-03-17 at 23 13 31 (4)](https://github.com/larajantolic/S3_portfolio/assets/156242796/154e751a-d701-428c-8f2d-f4d07197322c)
 
+# Train App Part two
+
+I created the final version of high fidelity prototyp for Train App. After some feedback, I added a part where users can follow live updates for trains that take the route that users are taking. I also added navigation bar on bottom for easier navigation and made the app more detailed overall.
+
+### Final Version
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/b744a051-b6e7-40cf-ac22-2befb6896fda)
+
+
 
 
 # HEX logo
@@ -36,6 +44,33 @@ After that, I created the logo in Illustrator, trying out a few different thickn
 
 ### Final version
 ![WhatsApp Image 2024-03-17 at 23 27 46](https://github.com/larajantolic/S3_portfolio/assets/156242796/8408a741-2c50-4ef5-a5a6-935ba56e885d)
+
+
+# Secondary Research for Group Project
+
+This was my first time doing secondary research. I started by listing the topics I needed more information about that were relevant to the project. I looked into everything from conveying history effectively to technology and interactive maps in education, and how to design them. Most of my research came from online articles, including those from professionals and existing research studies. I noted the most relevant information and asked for feedback, which suggested providing more details for better understanding. I updated my work based on this feedback and submitted it. This process helped clarify how to present the map and communicate with the target group. I then received feedback to use APA for citations, which I applied to my sources.
+
+
+### APA
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/438ee5b3-a8cc-42c9-88af-0482811f5f29)
+
+
+# Iteration in Blender Project
+
+I started by creating a mood board to find what would suit me best. Then, based on that mood board, I created a sketch that was realistic for my skill level. After that, I began making it in Blender. I completed my first version and, after getting some feedback, decided to make it more detailed and add new elements.
+
+### Mood Board
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/7d756dce-5cbe-4a70-b222-67ec01db7003)
+
+
+### Sketch
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/344c04bd-c915-4c57-89b8-4410ba93f660)
+
+
+### Final Blender version
+
+
+
 
 
 
