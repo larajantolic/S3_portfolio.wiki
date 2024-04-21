@@ -50,7 +50,8 @@ For a Blender workshop assignment, I had to create a low-poly diorama. I started
 
 ### Arabic House
 ![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/2f590907-c905-412d-971d-8281d2d5f9ee)
-![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/9062aaf9-5ec8-46d9-9e4c-59a8a96d3936)
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/6a275768-cfd9-49b4-b435-076d445303fa)
+
 
 
 
