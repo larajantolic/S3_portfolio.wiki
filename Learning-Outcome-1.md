@@ -1,5 +1,4 @@
-## Train app
-
+# Train app
 
 For one of the workshops, I had to come up with solutions and create different prototypes for the train app. I created designs based on the needs of three personas. I opted for a minimalistic design with large icons to avoid overwhelming users, catering specifically to one of their needs for something simple, easy to navigate, and minimalistic. This also made the app more readable for senior citizens. I included features like adding frequently used locations to the main page for easy access and a section for already purchased tickets to resolve the issue of searching through the app to find a ticket when needed. I started with a paper prototype, and received feedback that it had too many details, such as the visualization of the map, so in the second version, I removed a lot of unnecessary details to make it cleaner and less overwhelming. In the high-fidelity prototype that I created using Figma, I decided to use blue as my color palette because it's a calming color. This choice is significant since the app is often used last minute in a stressed environment. I also decided to include a feature for scrolling left or right for the locations option, as it allowed me to use fewer icons, making the front page look even more minimalistic while also adding a commonly used feature. Feedback for my prototypes was not yet given by teachers as they were not present this past Wednesday.
 
@@ -25,6 +24,23 @@ Link for mid-fidelity and high-fidelity prototyp: https://www.figma.com/file/ajs
 ![WhatsApp Image 2024-03-17 at 23 13 31 (4)](https://github.com/larajantolic/S3_portfolio/assets/156242796/ff0e9ff8-be8f-4351-9d25-04c8c9ab00af)
 
 
+
+
+# Business Card Design
+
+I designed my first business card for myself. I wanted it to reflect my style, so I chose a simple design. Simple designs can be a bit plain, so I added color to make it more interesting. To make it little bit different, I made the card vertical instead of horizontal. I put just the first letter of my name on the front to keep it simple, and I put the same letter on the back, designed to look like it's pressed in when printed. I chose light pink and dark green. Pink for a feminine touch and green for a more mature look. This way, I kept it colorful but still minimal.
+
+### Final Business Card
+![image](https://github.com/larajantolic/S3_portfolio/assets/156242796/73f16e6f-21ad-4a97-8b3c-eacd8bb6ec65)
+
+
+
+#  Concept Development for Group Project
+
+Once our group got the project, we started brainstorming. Our main idea was an interactive map of Eindhoven with event information, but we decided to explore other options aswell. My idea was an interactive map with a black and white, sketch style design. It would include videos, interviews, and images about the event, with slidable sections to reveal more detailed maps and current activities. I thought this idea fit our target audience of 18-24 years old and achieved our goal of educating while connecting history with today’s world.
+
+### Mind map
+![WhatsApp Image 2024-03-26 at 13 58 14](https://github.com/larajantolic/S3_portfolio/assets/156242796/c16c1532-b114-406f-8caf-6a5640c317ff)
 
 
 
